@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ignacio Barroso Gómez — Academic Archive</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LANDING SCREEN -->
+  <main id="landing" class="landing-container">
+    <p class="header-meta">Archival Fonds &amp; Research</p>
+    <h1 class="site-title">Ignacio Barroso Gómez</h1>
+
+    <div class="archive-duo">
+      <!-- Icon 1: Archive Box (Closed -> Opens on click) -->
+      <button
+        id="box-trigger"
+        class="archive-item item-box"
+        type="button"
+        aria-label="Open archive box"
+      >
+        <div class="box-visual">
+          <img
+            id="box-img-closed"
+            class="box-state-img is-visible"
+            src="images/caja-cerrada.png"
+            alt="Closed archival box"
+            onerror="this.alt='[Missing images/caja-cerrada.png]'"
+          >
+          <img
+            id="box-img-open"
+            class="box-state-img"
+            src="images/caja-abierta.png"
+            alt="Open archival box"
+            onerror="this.alt='[Missing images/caja-abierta.png]'"
+          >
+        </div>
+        <span class="item-caption">
+          [01] ARCHIVE BOX
+          <span class="item-sub">About Me, Research Experience, Teaching, Volunteering, Contact Me</span>
+        </span>
+      </button>
+
+      <!-- Icon 2: Microfilm Reel (Spins on click) -->
+      <button
+        id="reel-trigger"
+        class="archive-item item-reel"
+        type="button"
+        aria-label="Explore microfilm reel"
+      >
+        <img
+          id="reel-img"
+          src="images/carrete-microfilm.png"
+          alt="Microfilm reel with short film strip"
+          onerror="this.alt='[Missing images/carrete-microfilm.png]'"
+        >
+        <span class="item-caption">
+          [02] MICROFILM REEL
+          <span class="item-sub">Publications, Awards &amp; Fellowships, Digital Projects</span>
+        </span>
+      </button>
+    </div>
+  </main>
+
+  <!-- SECTION 1: ARCHIVE BOX -->
+  <section id="box-view" class="section-view" aria-label="Archive Box">
+    <div class="top-bar">
+      <button class="back-btn" type="button">← Return to index</button>
+    </div>
+
+    <p class="header-meta">Fonds 01 // Documentary &amp; Academic Record</p>
+    <h2 style="font-weight: normal; font-size: clamp(1.6rem, 2.5vw, 2.2rem); margin-bottom: 1.25rem;">Archive Box</h2>
+
+    <nav class="box-nav" aria-label="Archive Box sections">
+      <button class="box-tab active" type="button" data-panel="panel-about">About Me</button>
+      <button class="box-tab" type="button" data-panel="panel-research">Research Experience</button>
+      <button class="box-tab" type="button" data-panel="panel-teaching">Teaching Experience</button>
+      <button class="box-tab" type="button" data-panel="panel-volunteering">Volunteering</button>
+      <button class="box-tab" type="button" data-panel="panel-contact">Contact Me</button>
+    </nav>
+
+    <!-- 1. About Me -->
+    <div id="panel-about" class="box-panel active">
+      <div class="about-grid">
+        <div class="about-text">
+          <h3>About Me</h3>
+          <p>
+            As a Spanish researcher, my work sits at the intersection of East Asian political history, cultural studies, and international relations.
+          </p>
+          <p>
+            I began my academic training with a Bachelor’s with Honours in International Relations at Rey Juan Carlos University in Madrid, specialising in East Asian geopolitics and cross-strait relations. During my degree, I spent a year in the Department of Diplomacy at National Chengchi University (政治大学) in Taipei (2021–2022) on a Taiwan–Europe Connectivity Scholarship and Erasmus+ grant, gaining first-hand experience in the region. Driven by an interest in archival research and deeper cultural understanding, I then completed a Mandarin immersion programme at National Cheng Kung University (成功大学) in Tainan (2022–2023), supported by the Huayu Enrichment Scholarship.
+          </p>
+          <p>
+            For my master’s degree, I moved to Beijing to complete a fully funded LL.M. in China Studies (Politics &amp; International Relations) as a Yenching Scholar at Peking University (北京大学) (2024–2026). There, I shifted my focus toward Asia Cold War history and cultural management, writing my thesis on <em>An Analysis of the Motivations Behind the Chinese Art Treasures Exhibition, 1961–1962</em>.
+          </p>
+          <p>
+            Together, these experiences continue to shape my interdisciplinary approach to research into East Asian political history and cultural diplomacy.
+          </p>
+          <p class="cv-note">CV available upon request.</p>
+        </div>
+
+        <figure class="photo-box">
+          <div class="photo-frame">
+            <img
+              src="images/photo.jpg"
+              alt="Portrait of Ignacio Barroso Gómez"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+            >
+            <span class="photo-placeholder-text" style="display: none;">
+              [PHOTO SPACE]<br>Check images/photo.jpg
+            </span>
+          </div>
+          <figcaption class="photo-caption">Fig. 01 // Portrait</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <!-- 2. Research Experience -->
+    <div id="panel-research" class="box-panel">
+      <h3>Professional Experience</h3>
+      <p>
+        Throughout my academic training, I have held research and institutional roles across public, private, and international organisations, including universities and research centres:
+      </p>
+      <ul class="archive-list">
+
+        <li>
+          <span class="entry-meta">2025–present // IGADI (Galician Institute for International Analysis and Documentation) &amp; Observatorio de Política China</span>
+          <div><strong>Research Associate</strong></div>
+          <ul class="archive-bullets">
+            <li>Analysed China and China–Ibero-America political and economic engagement, with a focus on Macao, and worked on Spain–China strategic relations for a project funded by the Spanish Ministry of Foreign Affairs, European Union and Cooperation (MAEC).</li>
+            <li>Contributed research on social, cultural, and political developments in Chinese society for the drafting and analysis of the specialist <em>Observatorio de Política China</em> branch.</li>
+            <li>Delivered presentations and contributed to activities associated with the University of Santiago de Compostela.</li>
+          </ul>
+          <p style="margin-top: 0.5rem;">
+            <a class="film-link" href="https://www.igadi.gal/autorias/barroso/" target="_blank" rel="noopener noreferrer">IGADI Profile ↗</a>
+          </p>
+        </li>
+
+        <li>
+          <span class="entry-meta">2026 // The University of Hong Kong</span>
+          <div><strong>Visiting Research Scholar — Summer Research Programme</strong></div>
+          <ul class="archive-bullets">
+            <li>Research Project Advisor: Prof. Dr. Monica Lee Steinberg.</li>
+            <li>Conducted primary archival research on Cold War travelling art exhibitions from Hong Kong, mapping exhibition routes and simulating curatorial diplomacy, and designed a research poster of core archival findings for academic presentation.</li>
+          </ul>
+          <p style="margin-top: 0.5rem;">
+            <a class="film-link" href="https://classroom.gallery/summer-research-programme/summer-research-programme-2026/" target="_blank" rel="noopener noreferrer">Summer Research Programme 2026 ↗</a>
+          </p>
+        </li>
+
+        <li>
+          <span class="entry-meta">2026 // Beijing Contemporary Art Foundation (北京当代艺术基金会)</span>
+          <div><strong>Project Coordinator</strong></div>
+          <ul class="archive-bullets">
+            <li>Supported Spain–China collaborative projects, contributing to cross-cultural dialogue and exchange.</li>
+            <li>Facilitated exchanges between art institutions, providing communication and institutional support.</li>
+          </ul>
+          <p style="margin-top: 0.5rem;">
+            <a class="film-link" href="https://bcaf.org.cn/EN" target="_blank" rel="noopener noreferrer">Beijing Contemporary Art Foundation ↗</a>
+          </p>
+        </li>
+
+        <li>
+          <span class="entry-meta">2023 // Asia Society Korea Youth (ASK-Y), Asia Society Korea</span>
+          <div><strong>Fellowship</strong></div>
+          <ul class="archive-bullets">
+            <li>Coordinated and delivered presentations at bi-weekly academic discussions on global social challenges.</li>
+            <li>Managed guest bookings for visiting professors and diplomats in South Korea for debate engagement with the ASK-Y cohort.</li>
+            <li>Designed the cultural engagement project “Reading Between the Lines: K-Literature”, receiving the 2nd Place Award.</li>
+          </ul>
+          <p style="margin-top: 0.5rem;">
+            <a class="film-link" href="https://asiasociety.org/korea/asia-society-korea-youth-ask-y" target="_blank" rel="noopener noreferrer">Asia Society Korea Youth (ASK-Y) ↗</a>
+          </p>
+        </li>
+
+        <li>
+          <span class="entry-meta">2022 // EU–Japan Centre for Industrial Cooperation</span>
+          <div><strong>Business Support Intern</strong></div>
+          <ul class="archive-bullets">
+            <li>Conducted sectoral, industrial, and cultural research on the Japanese market to support European SME investment across the robotics, automotive, polymers, and online education sectors.</li>
+            <li>Delivered daily press reviews, market intelligence briefs, and editorial proofreading.</li>
+          </ul>
+          <p style="margin-top: 0.5rem;">
+            <a class="film-link" href="https://www.eu-japan.eu/" target="_blank" rel="noopener noreferrer">EU–Japan Centre ↗</a>
+          </p>
+        </li>
+
+      </ul>
+    </div>
+
+    <!-- 3. Teaching Experience -->
+    <div id="panel-teaching" class="box-panel">
+      <h3>Teaching Experience</h3>
+      <ul class="archive-list">
+        <li>
+          <span class="entry-meta">2025 // Peking University Summer School International</span>
+          <div><strong>Teaching Assistant, <em>Image and Society</em></strong></div>
+          <p>Supervisor: Prof. Wu Jing (吴靖).</p>
+        </li>
+        <li>
+          <span class="entry-meta">19 December 2025 &amp; 19 December 2026 // University of Santiago de Compostela (Online)</span>
+          <div><strong>Guest Lecture: “Educational Pathways for Researchers (Hispanic) in China”</strong></div>
+          <p>Course Module: <em>Ibero-America China Connections: Conducting Research in China</em>, part of the <em>Diploma in Chinese Economy and Politics</em>.</p>
+        </li>
+      </ul>
+    </div>
+
+    <!-- 4. Volunteering -->
+    <div id="panel-volunteering" class="box-panel">
+      <h3>Volunteering</h3>
+      <ul class="archive-list">
+
+        <li>
+          <span class="entry-meta">2023–2026 // <a href="https://clubalpbachspain.org/" target="_blank" rel="noopener noreferrer">Club Alpbach Spain (European Forum Alpbach) ↗</a></span>
+          <div><strong>Co-founder, Communication &amp; IT Lead</strong></div>
+        </li>
+
+        <li>
+          <span class="entry-meta">2025–2026 // Office of Global Communications, Peking University</span>
+          <div><strong>Volunteer Journalist</strong></div>
+        </li>
+
+        <li>
+          <span class="entry-meta">2025 // <a href="https://isd.pku.edu.cn/en/detail.php?id=501" target="_blank" rel="noopener noreferrer">Peking University &amp; University of Chicago Joint Summer School (IPAL) ↗</a></span>
+          <div><strong>Programme Assistant</strong></div>
+        </li>
+
+        <li>
+          <span class="entry-meta">2024–2025 // <a href="https://www.europeanguanxi.com/" target="_blank" rel="noopener noreferrer">European Guanxi ↗</a></span>
+          <div><strong>Writer and Editorial Board Member</strong></div>
+        </li>
+
+        <li>
+          <span class="entry-meta">2023–2024 // <a href="https://esthinktank.com/about-us/" target="_blank" rel="noopener noreferrer">European Student Think Tank ↗</a></span>
+          <div><strong>Deputy Head, Human Rights Working Group</strong></div>
+        </li>
+
+      </ul>
+    </div>
+
+    <!-- 5. Contact Me -->
+    <div id="panel-contact" class="box-panel">
+      <h3>Contact Me</h3>
+      <ul class="contact-list">
+        <li>
+          <span class="entry-meta">Email</span>
+          <a href="mailto:nachobarrosogomezz@hotmail.com">nachobarrosogomezz@hotmail.com</a>
+        </li>
+        <li>
+          <span class="entry-meta">LinkedIn</span>
+          <a href="https://www.linkedin.com/in/ignaciobarrosogomez/" target="_blank" rel="noopener noreferrer">linkedin.com/in/ignaciobarrosogomez/</a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SECTION 2: MICROFILM REEL -->
+  <section id="microfilm-view" class="section-view" aria-label="Microfilm Reel">
+    <div class="top-bar">
+      <button class="back-btn" type="button">← Return to index</button>
+    </div>
+
+    <div class="lightbox-table">
+      <p class="header-meta" style="color: #aaaaaa;">Reel 02 // Light Table &amp; Index</p>
+      <h2 style="font-weight: normal; margin-top: 0.4rem;">Microfilm Reel</h2>
+
+      <nav class="reel-nav" aria-label="Microfilm Reel sections">
+        <button class="reel-tab active" type="button" data-reel="reel-publications">Publications</button>
+        <button class="reel-tab" type="button" data-reel="reel-awards">Awards &amp; Fellowships</button>
+        <button class="reel-tab" type="button" data-reel="reel-digital">Digital Projects</button>
+      </nav>
+
+      <!-- 1. Publications -->
+      <div id="reel-publications" class="reel-panel active">
+
+        <!-- Book Chapters -->
+        <div class="pub-division">
+          <h3 class="pub-division-title">Book Chapters</h3>
+          <div class="film-strip-grid">
+            <article class="film-negative">
+              <div>
+                <span class="film-meta-tag">2026 // Book Chapter</span>
+                <p>
+                  Barroso, Ignacio. “Macao hacia Iberoamérica: diversificación económica y nuevas estrategias de conexión” [Macau toward Latin America: Economic diversification and new connection strategies]. In <em>España-China: Asociación estratégica para el conocimiento mutuo</em> [Spain–China: Strategic partnership for mutual knowledge], edited by Daniel González Palau and Raquel Isamara León de la Rosa, 78–88. 2026.
+                </p>
+              </div>
+              <div>
+                <span class="film-meta-tag" style="margin-top: 0.75rem;">ISBN: 978-84-09-86140-8</span>
+                <a class="film-link" href="https://www.igadi.gal/wp-content/uploads/IGADI-%E2%80%94-Espana-China-%E2%80%94-Asociacion-estrategica-para-el-conocimiento-mutuo.pdf" target="_blank" rel="noopener noreferrer">Read PDF ↗</a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Editorial -->
+        <div class="pub-division">
+          <h3 class="pub-division-title">Editorial</h3>
+          <div class="film-strip-grid">
+            <article class="film-negative">
+              <div>
+                <span class="film-meta-tag">January 2024 // Editorial Team</span>
+                <p>
+                  Part of 7-person editorial team, Special Issue: “Unveiling EU Strategic Autonomy: The Many Faces of a Global Project,” <em>European Youth Perspectives on International Relations of China (EYPIC) Journal</em> (January 2024).
+                </p>
+              </div>
+              <a class="film-link" href="https://www.europeanguanxi.com/eypic" target="_blank" rel="noopener noreferrer">View Issue ↗</a>
+            </article>
+          </div>
+        </div>
+
+        <!-- Conference Papers -->
+        <div class="pub-division">
+          <h3 class="pub-division-title">Conference Papers</h3>
+          <div class="film-strip-grid">
+
+            <article class="film-negative">
+              <div>
+                <span class="film-meta-tag">9 June 2026 // Conference Contribution (Online)</span>
+                <p>
+                  “The Human Frontier Between Two Empires: What Role Did the Sangleyes Play in Colonial Philippines?” Part of the annual research theme: <em>Manuel de Rada (Philippines–Spain)</em>, Fundación Qili.
+                </p>
+              </div>
+              <a class="film-link" href="https://fundacionqili.org/cuando-europa-descubrio-china-fronteras-humanas-entre-dos-mundos-redes-saberes-y-rutas-en-el-origen-de-un-mundo-interconectado/" target="_blank" rel="noopener noreferrer">View Programme ↗</a>
+            </article>
+
+            <article class="film-negative">
+              <div>
+                <span class="film-meta-tag">12–13 March 2026 // Conference Paper (Online)</span>
+                <p>
+                  “Reanimating History through Culture: The 80th Anniversary of Victory in the Chinese People’s War of Resistance in Cinema,” Society &amp; Culture panel, Observatorio de Política China, <em>XVI Simposio Internacional sobre Política China</em>.
+                </p>
+              </div>
+              <a class="film-link" href="https://www.politica-china.org/programa-preliminar-xvi-sei-2026/" target="_blank" rel="noopener noreferrer">View Programme ↗</a>
+            </article>
+
+            <article class="film-negative">
+              <div>
+                <span class="film-meta-tag">18 October 2025 // Conference Paper (In Person)</span>
+                <p>
+                  “From Spain to China: How Technology Can Reduce Disaster Inequality,” China–Europe Youth Dialogue Forum: <em>New Technologies and Social Equality</em>, Tongzhou Forum: China–EU Cooperation and Global Development, Renmin University, Beijing.
+                </p>
+              </div>
+              <a class="film-link" href="https://en.ruc.edu.cn/2025-10/20/c_219.htm" target="_blank" rel="noopener noreferrer">View Event ↗</a>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- Miscellaneous -->
+        <div class="pub-division">
+          <h3 class="pub-division-title">Miscellaneous</h3>
+          <div class="film-strip-grid">
+
+            <article class="film-negative">
+              <div>
+                <span class="film-meta-tag">26 February 2026 // Observatorio de Política China</span>
+                <p>
+                  Ignacio Barroso Gómez, “‘Haciendo visible lo invisible’: Feminismo en los márgenes del poder” [“Making the invisible visible”: Feminism on the margins of power], <em>Observatorio de Política China</em>.
+                </p>
+              </div>
+              <a class="film-link" href="https://www.politica-china.org/haciendo-visible-lo-invisible-feminismo-en-los-margenes-del-poder/" target="_blank" rel="noopener noreferrer">Read Article ↗</a>
+            </article>
+
+            <article class="film-negative">
+              <div>
+                <span class="film-meta-tag">7 November 2025 // IGADI</span>
+                <p>
+                  Ignacio Barroso Gómez, “Macau, lusofonía e Galicia: Cara a unha nova xeografía educativa” [Macau, Lusophony, and Galicia: Toward a New Educational Geography], <em>Instituto Galego de Análise e Documentación Internacional (IGADI)</em>.
+                </p>
+              </div>
+              <a class="film-link" href="https://www.igadi.gal/es/analise/macau-lusofonia-e-galicia-cara-a-unha-nova-xeografia-educativa/" target="_blank" rel="noopener noreferrer">Read Analysis ↗</a>
+            </article>
+
+            <article class="film-negative">
+              <div>
+                <span class="film-meta-tag">19 October 2025 // IGADI</span>
+                <p>
+                  Ignacio Barroso Gómez, “Outubro, o mes do novo Macau” [October, the Month of the New Macau], <em>Instituto Galego de Análise e Documentación Internacional (IGADI)</em>.
+                </p>
+              </div>
+              <a class="film-link" href="https://www.igadi.gal/es/analise/outubro-o-mes-do-novo-macau/" target="_blank" rel="noopener noreferrer">Read Analysis ↗</a>
+            </article>
+
+            <article class="film-negative">
+              <div>
+                <span class="film-meta-tag">20 December 2024 // European Guanxi</span>
+                <p>
+                  Ignacio Barroso Gómez, “Socialists and Democrats: A Party in Decline, Favouring a Shield against the Far Right While Giving Little Attention to China,” <em>European Guanxi</em> (updated 20 December 2024).
+                </p>
+              </div>
+              <a class="film-link" href="https://www.europeanguanxi.com/post/socialists-and-democrats-a-party-in-decline-favouring-a-shield-against-the-far-right-while-giving" target="_blank" rel="noopener noreferrer">Read Article ↗</a>
+            </article>
+
+          </div>
+        </div>
+
+      </div>
+
+      <!-- 2. Awards & Fellowships -->
+      <div id="reel-awards" class="reel-panel">
+
+        <!-- External -->
+        <div class="pub-division">
+          <h3 class="pub-division-title">External</h3>
+          <div class="film-strip-grid">
+
+            <!-- HKU: 3 frames -->
+            <article class="film-negative">
+              <div>
+                <span class="film-meta-tag">2026</span>
+                <p><strong>Summer Research Programme, Hong Kong University</strong></p>
+                <p class="award-desc">
+                  Fully funded three-month research programme (acceptance rate below 5%) focusing on travelling art exhibitions during the Cold War. Advisor: Professor Monica Lee Steinberg.
+                </p>
+              </div>
+              <div>
+                <div class="camera-roll" aria-label="Camera roll for Summer Research Programme, Hong Kong University">
+                  <span class="camera-roll-label">Camera Roll // 03 Frames</span>
+                  <div class="camera-roll-frames">
+                    <div class="roll-frame">
+                      <img src="images/hku-award-1.jpg" alt="HKU Summer Research Programme frame 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                      <span class="roll-placeholder" style="display:none;">Frame 01<br>hku-award-1.jpg</span>
+                    </div>
+                    <div class="roll-frame">
+                      <img src="images/hku-award-2.jpg" alt="HKU Summer Research Programme frame 2" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                      <span class="roll-placeholder" style="display:none;">Frame 02<br>hku-award-2.jpg</span>
+                    </div>
+                    <div class="roll-frame">
+                      <img src="images/hku-award-3.jpg" alt="HKU Summer Research Programme frame 3" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                      <span class="roll-placeholder" style="display:none;">Frame 03<br>hku-award-3.jpg</span>
+                    </div>
+                  </div>
+                </div>
+                <a class="film-link" href="https://gradsch.hku.hk/news_and_events/news_and_future_events/summer-research-programme-2026" target="_blank" rel="noopener noreferrer">View Programme ↗</a>
+              </div>
+            </article>
+
+            <!-- Yenching: 1 frame -->
+            <article class="film-negative">
+              <div>
+                <span class="film-meta-tag">2024–26</span>
+                <p><strong>Yenching Academy Scholarship, Peking University</strong></p>
+                <p class="award-desc">
+                  Fully funded master’s programme scholarship (acceptance rate below 3%); sole Spanish representative in the 10th cohort.
+                </p>
+              </div>
+              <div>
+                <div class="camera-roll" aria-label="Camera roll for Yenching Academy Scholarship">
+                  <span class="camera-roll-label">Camera Roll // 01 Frame</span>
+                  <div class="camera-roll-frames">
+                    <div class="roll-frame">
+                      <img src="images/yenching-1.jpg" alt="Yenching Academy Scholarship frame 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                      <span class="roll-placeholder" style="display:none;">Frame 01<br>yenching-1.jpg</span>
+                    </div>
+                  </div>
+                </div>
+                <a class="film-link" href="https://yenchingacademy.pku.edu.cn/directory.jsp?urltype=tree.TreeTempUrl&wbtreeid=1174" target="_blank" rel="noopener noreferrer">View Scholar Directory ↗</a>
+              </div>
+            </article>
+
+            <!-- Fundación Carolina: 3 frames -->
+            <article class="film-negative">
+              <div>
+                <span class="film-meta-tag">2024</span>
+                <p><strong>Ibero-American Young Leader, Fundación Carolina</strong></p>
+                <p class="award-desc">
+                  Fully funded professional training programme in public policy and youth engagement across Spain and Brussels; selected as one of 25 scholars representing Ibero-America.
+                </p>
+              </div>
+              <div>
+                <div class="camera-roll" aria-label="Camera roll for Fundación Carolina">
+                  <span class="camera-roll-label">Camera Roll // 03 Frames</span>
+                  <div class="camera-roll-frames">
+                    <div class="roll-frame">
+                      <img src="images/carolina-1.jpg" alt="Fundación Carolina frame 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                      <span class="roll-placeholder" style="display:none;">Frame 01<br>carolina-1.jpg</span>
+                    </div>
+                    <div class="roll-frame">
+                      <img src="images/carolina-2.jpg" alt="Fundación Carolina frame 2" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                      <span class="roll-placeholder" style="display:none;">Frame 02<br>carolina-2.jpg</span>
+                    </div>
+                    <div class="roll-frame">
+                      <img src="images/IMG_1485.JPG" alt="Fundación Carolina frame 3" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                      <span class="roll-placeholder" style="display:none;">Frame 03<br>IMG_1485.JPG</span>
+                    </div>
+                  </div>
+                </div>
+                <a class="film-link" href="https://www.fundacioncarolina.es/jovenes-lideres-iberoamericanos-2024/" target="_blank" rel="noopener noreferrer">View Programme ↗</a>
+              </div>
+            </article>
+
+            <!-- ASK-Y: 2 frames -->
+            <article class="film-negative">
+              <div>
+                <span class="film-meta-tag">2023–24</span>
+                <p><strong>Asia Society Korea Youth (ASK-Y), Asia Society</strong></p>
+                <p class="award-desc">
+                  One of six scholars selected to coordinate and deliver presentations at bi-weekly academic discussions addressing social issues and global challenges.
+                </p>
+              </div>
+              <div>
+                <div class="camera-roll" aria-label="Camera roll for Asia Society Korea Youth">
+                  <span class="camera-roll-label">Camera Roll // 02 Frames</span>
+                  <div class="camera-roll-frames">
+                    <div class="roll-frame">
+                      <img src="images/asky-1.jpg" alt="ASK-Y fellowship frame 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                      <span class="roll-placeholder" style="display:none;">Frame 01<br>asky-1.jpg</span>
+                    </div>
+                    <div class="roll-frame">
+                      <img src="images/asky-2.jpg" alt="ASK-Y fellowship frame 2" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                      <span class="roll-placeholder" style="display:none;">Frame 02<br>asky-2.jpg</span>
+                    </div>
+                  </div>
+                </div>
+                <a class="film-link" href="https://asiasociety.org/korea/asia-society-korea-youth-ask-y" target="_blank" rel="noopener noreferrer">View Fellowship ↗</a>
+              </div>
+            </article>
+
+            <!-- Alpbach: 3 frames -->
+            <article class="film-negative">
+              <div>
+                <span class="film-meta-tag">2023</span>
+                <p><strong>European Forum Alpbach International Scholarship, European Forum Alpbach</strong></p>
+                <p class="award-desc">
+                  [Add a short description of your Alpbach scholarship or seminar participation here.]
+                </p>
+              </div>
+              <div>
+                <div class="camera-roll" aria-label="Camera roll for European Forum Alpbach">
+                  <span class="camera-roll-label">Camera Roll // 03 Frames</span>
+                  <div class="camera-roll-frames">
+                    <div class="roll-frame">
+                      <img src="images/alpbach-1.jpg" alt="European Forum Alpbach frame 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                      <span class="roll-placeholder" style="display:none;">Frame 01<br>alpbach-1.jpg</span>
+                    </div>
+                    <div class="roll-frame">
+                      <img src="images/alpbach-2.jpg" alt="European Forum Alpbach frame 2" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                      <span class="roll-placeholder" style="display:none;">Frame 02<br>alpbach-2.jpg</span>
+                    </div>
+                    <div class="roll-frame">
+                      <img src="images/alpbach-3.JPG" alt="European Forum Alpbach frame 3" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                      <span class="roll-placeholder" style="display:none;">Frame 03<br>alpbach-3.JPG</span>
+                    </div>
+                  </div>
+                </div>
+                <a class="film-link" href="https://www.alpbach.org/" target="_blank" rel="noopener noreferrer">View Forum ↗</a>
+              </div>
+            </article>
+
+            <!-- Huayu: 1 frame -->
+            <article class="film-negative">
+              <div>
+                <span class="film-meta-tag">2022–23</span>
+                <p><strong>Huayu Enrichment Scholarship Program, Ministry of Education (Taiwan)</strong></p>
+                <p class="award-desc">
+                  [Add a short description of your Mandarin immersion scholarship in Tainan here.]
+                </p>
+              </div>
+              <div>
+                <div class="camera-roll" aria-label="Camera roll for Huayu Enrichment Scholarship">
+                  <span class="camera-roll-label">Camera Roll // 01 Frame</span>
+                  <div class="camera-roll-frames">
+                    <div class="roll-frame">
+                      <img src="images/huayu-1.jpg" alt="Huayu Enrichment Scholarship frame 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                      <span class="roll-placeholder" style="display:none;">Frame 01<br>huayu-1.jpg</span>
+                    </div>
+                  </div>
+                </div>
+                <a class="film-link" href="https://www.roc-taiwan.org/es_es/post/29434.html" target="_blank" rel="noopener noreferrer">View Scholarship ↗</a>
+              </div>
+            </article>
+
+            <!-- Taiwan-Europe: 2 frames -->
+            <article class="film-negative">
+              <div>
+                <span class="film-meta-tag">2021–22</span>
+                <p><strong>Taiwan-Europe Connectivity Scholarship, Ministry of Foreign Affairs (Taiwan)</strong></p>
+                <p class="award-desc">
+                  [Add a short description of your exchange scholarship at National Chengchi University here.]
+                </p>
+              </div>
+              <div>
+                <div class="camera-roll" aria-label="Camera roll for Taiwan-Europe Connectivity Scholarship">
+                  <span class="camera-roll-label">Camera Roll // 02 Frames</span>
+                  <div class="camera-roll-frames">
+                    <div class="roll-frame">
+                      <img src="images/taiwan-eu-1.jpg" alt="Taiwan-Europe Connectivity Scholarship frame 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                      <span class="roll-placeholder" style="display:none;">Frame 01<br>taiwan-eu-1.jpg</span>
+                    </div>
+                    <div class="roll-frame">
+                      <img src="images/taiwan-eu-2.jpg" alt="Taiwan-Europe Connectivity Scholarship frame 2" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                      <span class="roll-placeholder" style="display:none;">Frame 02<br>taiwan-eu-2.jpg</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- Internal -->
+        <div class="pub-division">
+          <h3 class="pub-division-title">Internal</h3>
+          <div class="film-strip-grid">
+
+            <article class="film-negative">
+              <div>
+                <span class="film-meta-tag">2023 (Language Programme: 2025)</span>
+                <p><strong>Yenching Academy Language Grant</strong></p>
+                <p class="award-desc">
+                  Language programme grant completed at Beijing Language and Culture University (2025).
+                </p>
+              </div>
+            </article>
+
+            <article class="film-negative">
+              <div>
+                <span class="film-meta-tag">2025</span>
+                <p><strong>Outstanding Student Reporter of the Peking University Media Convergence Group, Office of Global Communication of Peking University</strong></p>
+                <p class="award-desc">
+                  [Add a short description of your reporting or multimedia coverage at Peking University here.]
+                </p>
+              </div>
+            </article>
+
+            <article class="film-negative">
+              <div>
+                <span class="film-meta-tag">2025</span>
+                <p><strong>Yenching Academy Distinguished Research Award and Outstanding Poster Award, Yenching Academy</strong></p>
+                <p class="award-desc">
+                  [Add a short description of the research and poster awards at Yenching Academy here.]
+                </p>
+              </div>
+            </article>
+
+            <article class="film-negative">
+              <div>
+                <span class="film-meta-tag">2018–23</span>
+                <p><strong>Bachelor's Degree Extraordinary Prize, Rey Juan Carlos University</strong></p>
+                <p class="award-desc">
+                  Highest-ranked student in graduating class.
+                </p>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+      </div>
+
+      <!-- 3. Digital Projects -->
+      <div id="reel-digital" class="reel-panel">
+        <div class="film-strip-grid">
+          <article class="film-negative">
+            <div>
+              <span class="film-meta-tag">2026 // Interactive Web Game</span>
+              <p style="margin-top: 0.35rem; font-size: 0.95rem;">
+                <strong>Dramatic Diplomacy: Opening the Bamboo Curtain</strong>
+              </p>
+
+              <!-- Game Logo Space -->
+              <div class="project-logo-box">
+                <img
+                  src="images/dramatic-diplomacy-logo.png"
+                  alt="Dramatic Diplomacy: Opening the Bamboo Curtain logo"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+                >
+                <span class="roll-placeholder" style="display:none; color: #666666;">
+                  [GAME LOGO SPACE]<br>Check images/dramatic-diplomacy-logo.png
+                </span>
+              </div>
+
+              <!-- Game Description -->
+              <div class="award-desc">
+                <p>
+                  <em>Dramatic Diplomacy: Opening the Bamboo Curtain</em> is a web game built with HTML, CSS, and JavaScript. Players assume the role of a Hong Kong-based junior curator responsible for organising three travelling art exhibitions during the Cold War, grounded in historical case studies from the era.
+                </p>
+                <p style="margin-top: 0.5rem;">
+                  The player selects artworks based on aesthetic taste and curatorial vision rather than political calculation; however, as each exhibition tours, the political realities of “dramatic diplomacy” take shape. Players who successfully navigate all three exhibition tours are promoted to Museum Director.
+                </p>
+              </div>
+            </div>
+
+            <div>
+              <!-- Player Point of View Screenshot Carousel (6 frames) -->
+              <div class="pov-carousel" aria-label="Gameplay screenshots from player point of view">
+                <div class="pov-header">
+                  <span class="camera-roll-label" style="margin-bottom: 0;">Player POV // Gameplay Reel</span>
+                  <div class="pov-controls">
+                    <button class="pov-btn" type="button" aria-label="Previous screenshot">←</button>
+                    <button class="pov-btn" type="button" aria-label="Next screenshot">→</button>
+                  </div>
+                </div>
+
+                <div class="pov-viewport" id="pov-viewport">
+                  <div class="pov-slide active" data-caption="Frame 01 // Curatorial Selection Desk">
+                    <img src="images/dd-pov-1.png" alt="Gameplay screenshot 1: Curatorial selection desk" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                    <span class="roll-placeholder" style="display:none;">[SCREENSHOT 01]<br>images/dd-pov-1.png</span>
+                  </div>
+                  <div class="pov-slide" data-caption="Frame 02 // Exhibition Tour Route &amp; Reception">
+                    <img src="images/dd-pov-2.png" alt="Gameplay screenshot 2: Exhibition tour route" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                    <span class="roll-placeholder" style="display:none;">[SCREENSHOT 02]<br>images/dd-pov-2.png</span>
+                  </div>
+                  <div class="pov-slide" data-caption="Frame 03 // Diplomatic Consequences &amp; Promotion">
+                    <img src="images/dd-pov-3.png" alt="Gameplay screenshot 3: Diplomatic outcomes" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                    <span class="roll-placeholder" style="display:none;">[SCREENSHOT 03]<br>images/dd-pov-3.png</span>
+                  </div>
+                  <div class="pov-slide" data-caption="Frame 04 // Curatorial &amp; Diplomatic Dispatch">
+                    <img src="images/dd-pov-4.png" alt="Gameplay screenshot 4" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                    <span class="roll-placeholder" style="display:none;">[SCREENSHOT 04]<br>images/dd-pov-4.png</span>
+                  </div>
+                  <div class="pov-slide" data-caption="Frame 05 // Exhibition Tour Progression">
+                    <img src="images/dd-pov-5.png" alt="Gameplay screenshot 5" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                    <span class="roll-placeholder" style="display:none;">[SCREENSHOT 05]<br>images/dd-pov-5.png</span>
+                  </div>
+                  <div class="pov-slide" data-caption="Frame 06 // Campaign Outcome &amp; Review">
+                    <img src="images/dd-pov-6.png" alt="Gameplay screenshot 6" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                    <span class="roll-placeholder" style="display:none;">[SCREENSHOT 06]<br>images/dd-pov-6.png</span>
+                  </div>
+                </div>
+
+                <div class="pov-caption">
+                  <span id="pov-caption-text">Frame 01 // Curatorial Selection Desk</span>
+                  <span id="pov-counter">1 / 6</span>
+                </div>
+              </div>
+
+              <!-- Launch Link -->
+              <a class="film-link" href="https://ignaciobg99.github.io/DRAMATIC_DIPLOMACY/" target="_blank" rel="noopener noreferrer">Play Interactive Game ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
